@@ -16,7 +16,10 @@ on:
   repository_dispatch:
   workflow_dispatch:
 
-permissions:  contents: writeenv:
+permissions:
+  contents: write
+
+env:
   REPO_URL: https://github.com/openwrt/openwrt
   REPO_BRANCH: v25.12.5
   FEEDS_CONF: feeds.conf.default
